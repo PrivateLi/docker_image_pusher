@@ -1,2 +1,2 @@
-apache/apisix:3.21.0-debian
-# gcr.io/etcd-development/etcd:v3.5.17
+# apache/apisix:3.21.0-debian
+gcr.io/etcd-development/etcd:v3.5.17
