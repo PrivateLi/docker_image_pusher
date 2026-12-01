@@ -1,2 +1,2 @@
-openmetadata/ingestion:2.0.10
-elasticsearch:9.3.0
+apache/apisix:3.21.0-debian
+gcr.io/etcd-development/etcd:v3.5.17
